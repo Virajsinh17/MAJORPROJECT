@@ -1,0 +1,73 @@
+<%- layout("/layouts/boilerplate")%>
+<body>
+    <div class="row">
+        <div class="col-8 offset-2">
+        <br/>
+            <h3>Create a New Listing</h3>
+    <form method="POST" action="/listings" class="needs-validation" novalidate enctype="multipart/form-data">
+        <div class="mb-3">
+            <lable for="title" class="form-label">Title</lable>
+            <input name="listing[title]" placeholder="enter Catchy Title" type="text" class="form-control" required>
+            <div class="valid-feedback"> Title Looks Good</div>
+        </div>
+
+        <div class="mb-3">
+            <lable for="description" class="form-label">Description</lable>
+            <textarea name="listing[description]" placeholder="enter description here"  class="form-control"required ></textarea>
+            <div class="invalid-feedback"> Description Must be shorter </div>
+        </div>
+       
+        <div class="mb-3">
+            <lable for="image" class="form-label">Upload Listing Image</lable>
+            <input name="listing[image]"  type="file" class="form-control">
+        </div>
+        
+        <div class="row">
+            <div class="mb-3 col-md-4">
+            <lable for="price" class="form-label">Price</lable>
+            <input name="listing[price]" placeholder="1200"  class="form-control" required >
+            <div class="invalid-feedback"> Price should be Valid </div>
+        </div>
+        <div class="mb-3 col-md-8">
+            <lable for="country " class="form-label" >Country</lable>
+             <input name="listing[country]" placeholder="India" type="text" class="form-control" required >
+              <div class="invalid-feedback"> Country should be Valid </div>
+        </div>
+        </div>
+        
+        <div class="mb-3">
+            <lable for="location" class="form label">Location</lable>
+            <input name="listing[location]" placeholder="Mumbai, Maharashtra" type="text" class="form-control" required >
+             <div class="invalid-feedback"> Location should be Valid </div>
+        </div>
+
+<div class="mb-3">
+    <label for="category" class="form-label">Category</label>
+    <select name="listing[category]" id="category" class="form-select" required>
+        <option value="" selected disabled>Choose a category</option>
+        <option value="trending">Trending</option>
+        <option value="rooms">Rooms</option>
+        <option value="mountain">Mountains</option>
+        <option value="boat">Boats</option>
+        <option value="amazing-pool">Amazing Pools</option>
+        <option value="arctic">Arctic</option>
+        <option value="iconic-cities">Iconic Cities</option>
+        <option value="castle">Castles</option>
+        <option value="farm">Farms</option>
+        <option value="camping">Camping</option>
+        <option value="domes">Domes</option>
+        <option value="beach">Beaches</option>
+        </select>
+        <div class="invalid-feedback">
+        Please select a category.
+        </div>
+        </div>
+
+        <br><br/>
+        <button class="btn btn-dark add-btn">Add</button>
+        <br><br/>
+
+    </form>
+    </div>
+    </div>
+</body>
