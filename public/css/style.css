@@ -134,23 +134,37 @@ min-height:100vh;
 }
 /* Remove the old .navbar-collapse block and use this: */
 @media (max-width: 767px) {
-    .navbar {
-        height: auto;
-        padding: 0.75rem 0.5rem;
-    }
+  .navbar {
+    min-height: auto;
+    padding: 0.5rem 0.75rem;
+  }
 
-    .search-inp {
-        padding: 0.4rem 1rem;
-        font-size: 0.9rem;
-        width: 100%;
-    }
+  /* Compact search input & button */
+  .search-form {
+    width: 100%;
+    max-width: 340px; /* keeps it neat and centered */
+  }
 
-    .search-btn {
-        padding: 0.4rem 0.8rem;
-        font-size: 0.9rem;
-    }
+  .search-inp {
+    padding: 0.35rem 1rem !important;
+    font-size: 0.85rem !important;
+  }
 
-    .nav-link {
-        font-size: 0.9rem;
-    }
+  .search-btn {
+    padding: 0.35rem 0.8rem !important;
+    font-size: 0.85rem !important;
+  }
+
+  /* Keep Airbnb / SignUp / Log in on a single tight line */
+  .mobile-nav-actions {
+    display: flex !important;
+    flex-direction: row !important;
+    white-space: nowrap;
+    gap: 0.6rem;
+  }
+
+  .mobile-nav-actions .nav-link {
+    font-size: 0.82rem !important;
+    padding: 0.2rem 0.2rem !important;
+  }
 }
