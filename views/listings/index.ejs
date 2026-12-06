@@ -1,40 +1,65 @@
 <%- layout("/layouts/boilerplate")%> 
 
 <style>
-  #filters{
-    display:flex;
-    flex-wrap:wrap;
+  #filters {
+    display: flex;
     align-items: center;
+    overflow-x: auto;       /* Enables smooth horizontal swipe on mobile */
+    white-space: nowrap;
+    scrollbar-width: none;  /* Hides scrollbar on Firefox */
+    padding: 0.5rem 0;
   }
-  .filter{
+
+  /* Hide scrollbar on Chrome, Safari, and Edge */
+  #filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter {
     text-align: center;
-    margin-right: 1.5rem;
-    margin-top: 1rem;
+    margin-right: 2rem;
     opacity: 0.7;
+    text-decoration: none;
+    color: inherit;
+    flex-shrink: 0;         /* Prevents icons from squishing together */
   }
-  .filter:hover{
+
+  .filter:hover {
     opacity: 1;
     cursor: pointer;
   }
-  .filter p{
-    font-size:0.8rem;
+
+  .filter p {
+    font-size: 0.8rem;
+    margin-bottom: 0;
+    margin-top: 0.25rem;
   }
-  .tax-info{
-    display:none
+
+  .tax-info {
+    display: none;
   }
-  .tax-toggle{
-    border:1px solid black;
+
+  .tax-toggle {
+    border: 1px solid #ddd;
     border-radius: 1rem;
     height: 3.25rem;
-    padding: 1rem;
-    margin-left: 3rem;
-    display:flex;
+    padding: 0.75rem 1rem;
+    margin-left: auto;      /* Pushes toggle to the right on laptop */
+    display: flex;
     align-items: center;
+    flex-shrink: 0;         /* Keeps toggle box intact */
   }
-  .filter {
-    text-decoration: none;
-    color: inherit;
-}
+
+  @media (max-width: 767px) {
+    .filter {
+      margin-right: 1.25rem;
+    }
+    .tax-toggle {
+      margin-left: 0.5rem;  /* Keeps spacing consistent on mobile swipe */
+      height: 2.75rem;
+      font-size: 0.85rem;
+    }
+  }
 </style>
 
     <div id="filters">
