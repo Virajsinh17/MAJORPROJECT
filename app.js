@@ -67,8 +67,7 @@ const sessionOptions = {
         httpOnly : true,
     },
 };
- app.get("/" , (req,res) => {
-     res.redirect("/listings");})
+
 
 app.use(session(sessionOptions));
 app.use(flash());
@@ -100,6 +99,11 @@ app.use((req,res,next) => {
 app.use("/listings" , listingRouter);
 app.use("/listings/:id/reviews" ,reviewRouter);
 app.use("/" , userRouter);
+
+// 404 route — keep this last
+app.use((req, res, next) => {
+    next(new ExpressError(404, "Page not found"));
+});
 
 app.use((req, res, next) => {
     next(new ExpressError(404, "Page not found"));
