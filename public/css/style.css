@@ -132,39 +132,3 @@ min-height:100vh;
 .search-container form {
     width: 100%;
 }
-
-@media (max-width: 767px) {
-  .navbar {
-    min-height: auto;
-    padding: 0.5rem 0.75rem;
-  }
-
-  /* Compact search input & button */
-  .search-form {
-    width: 100%
-    max-width: 340px; /* keeps it neat and centered */
-  }
-
-  .search-inp {
-    padding: 0.35rem 1rem !important;
-    font-size: 0.85rem !important;
-  }
-
-  .search-btn {
-    padding: 0.35rem 0.8rem !important;
-    font-size: 0.85rem !important;
-  }
-
-  /* Keep Airbnb / SignUp / Log in on a single tight line */
-  .mobile-nav-actions {
-    display: flex !important;
-    flex-direction: row !important;
-    white-space: nowrap;
-    gap: 0.6rem;
-  }
-
-  .mobile-nav-actions .nav-link {
-    font-size: 0.82rem !important;
-    padding: 0.2rem 0.2rem !important;
-  }
-}
