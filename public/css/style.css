@@ -132,7 +132,7 @@ min-height:100vh;
 .search-container form {
     width: 100%;
 }
-/* Remove the old .navbar-collapse block and use this: */
+
 @media (max-width: 767px) {
   .navbar {
     min-height: auto;
@@ -141,7 +141,7 @@ min-height:100vh;
 
   /* Compact search input & button */
   .search-form {
-    width: 100%;
+    width: 100%
     max-width: 340px; /* keeps it neat and centered */
   }
 
